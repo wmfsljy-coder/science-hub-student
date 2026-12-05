@@ -1,0 +1,962 @@
+{
+ "updated": "2026-12-04",
+ "note": "유튜브 「교실 너머 과학」(옛 이름 와이랩) 영상 ↔ 단원 소단원 연결. targets: repo(과목 키)·pages(저장소 이름)·unit(단원 폴더)·n(소단원 번호). 단원 화면은 assets/video-links.js 가, 허브 칠판모드는 fetch-content 가 읽습니다. role: 핵심(성취기준과 바로 맞음)·도입(흥미 끌기·적용). 영상당 최대 3곳. beyond: 교육과정 밖 내용 안내(있을 때만).",
+ "videos": [
+  {
+   "id": "QUXF0ENOBEc",
+   "url": "https://youtube.com/shorts/QUXF0ENOBEc",
+   "title": "태양은 1초에 400만 톤씩 가벼워지는데 왜 꺼지지 않을까?",
+   "label": "태양 핵융합 영상",
+   "dur": "1분 52초",
+   "note": "석탄 태양, 질량-에너지 등가(E = Δmc²), 수소 핵융합을 영상으로 정리합니다.",
+   "targets": [
+    {
+     "repo": "integrated-science-2",
+     "pages": "integrated-science-2",
+     "unit": "2-2",
+     "n": "01",
+     "role": "핵심"
+    },
+    {
+     "repo": "integrated-science-1",
+     "pages": "integrated-science-1",
+     "unit": "2-1",
+     "n": "02",
+     "role": "도입"
+    },
+    {
+     "repo": "earth-science-2",
+     "pages": "earth-science-2",
+     "unit": "3-2",
+     "n": "02",
+     "role": "도입"
+    }
+   ]
+  },
+  {
+   "id": "whzdXMDQaX0",
+   "url": "https://youtube.com/shorts/whzdXMDQaX0",
+   "title": "태양 에너지는 어떻게 밥과 전기가 될까?",
+   "label": "태양 에너지 흐름 영상",
+   "dur": "2분 11초",
+   "note": "햇빛이 열·바람·비·밥·석탄·전기로 바뀌는 길과, 태양에서 오지 않은 에너지(조력·지열·원자력)를 영상으로 정리합니다.",
+   "targets": [
+    {
+     "repo": "integrated-science-2",
+     "pages": "integrated-science-2",
+     "unit": "2-2",
+     "n": "01",
+     "role": "핵심"
+    },
+    {
+     "repo": "integrated-science-2",
+     "pages": "integrated-science-2",
+     "unit": "2-2",
+     "n": "02",
+     "role": "도입"
+    },
+    {
+     "repo": "integrated-science-1",
+     "pages": "integrated-science-1",
+     "unit": "3-1",
+     "n": "02",
+     "role": "도입"
+    }
+   ]
+  },
+  {
+   "id": "qvPDdxdJ5Ik",
+   "url": "https://youtube.com/shorts/qvPDdxdJ5Ik",
+   "title": "적도 바다 50cm 차이가 왜 우리 겨울을 바꿀까?",
+   "label": "엘니뇨·라니냐 영상",
+   "dur": "2분 44초",
+   "note": "가열·냉각, 기압, 무역풍, 용승, 기압 역전(남방 진동), 이상기후, 반대 현상인 라니냐까지 세계지도 위 입체 모형으로 정리합니다.",
+   "targets": [
+    {
+     "repo": "integrated-science-2",
+     "pages": "integrated-science-2",
+     "unit": "2-1",
+     "n": "03",
+     "role": "핵심"
+    },
+    {
+     "repo": "earth-science-2",
+     "pages": "earth-science-2",
+     "unit": "1-2",
+     "n": "01",
+     "role": "핵심"
+    }
+   ],
+   "beyond": "라니냐는 통합과학2 교과서 밖이에요(지구과학에서 배움)."
+  },
+  {
+   "id": "DeqhJRaZ4cY",
+   "url": "https://youtube.com/shorts/DeqhJRaZ4cY",
+   "title": "밀물과 썰물은 왜 하루 두 번 올까?",
+   "label": "조석 영상",
+   "dur": "2분 24초",
+   "note": "달의 인력과 원심력이 만드는 기조력, 물때가 하루 약 50분씩 늦어지는 이유(달 공전 약 12°·지구 자전 15°/시간), 보름·그믐의 사리와 상현·하현의 조금을 영상으로 정리합니다.",
+   "targets": [
+    {
+     "repo": "earth-system-2",
+     "pages": "earth-system-2",
+     "unit": "2-1",
+     "n": "04",
+     "role": "핵심"
+    },
+    {
+     "repo": "integrated-science-1",
+     "pages": "integrated-science-1",
+     "unit": "3-1",
+     "n": "02",
+     "role": "도입"
+    }
+   ]
+  },
+  {
+   "id": "dycg8euJ5jQ",
+   "url": "https://youtube.com/shorts/dycg8euJ5jQ",
+   "title": "온실 효과가 없으면 왜 지구가 얼어붙을까?",
+   "label": "온실 효과 영상",
+   "dur": "2분 10초",
+   "note": "복사 평형 온도(약 −18℃), 태양 복사와 지구 복사, 대기의 선택적 흡수와 대기의 창, 재복사, 온실 효과의 강화와 지구 온난화를 영상으로 정리합니다.",
+   "targets": [
+    {
+     "repo": "earth-system-2",
+     "pages": "earth-system-2",
+     "unit": "2-2",
+     "n": "01",
+     "role": "핵심"
+    },
+    {
+     "repo": "integrated-science-2",
+     "pages": "integrated-science-2",
+     "unit": "2-1",
+     "n": "03",
+     "role": "핵심"
+    },
+    {
+     "repo": "earth-science-2",
+     "pages": "earth-science-2",
+     "unit": "1-2",
+     "n": "03",
+     "role": "도입"
+    }
+   ]
+  },
+  {
+   "id": "vR1MeJZnDNY",
+   "url": "https://youtube.com/shorts/vR1MeJZnDNY",
+   "title": "석탄 100을 태워 전구를 켜면 왜 빛은 2뿐일까?",
+   "label": "에너지 효율 영상",
+   "dur": "1분 25초",
+   "note": "카르노가 꿰뚫어 본 열기관 효율의 한계(이론상 최대 약 63%), 석탄 100 → 전기 40 → 송전 후 38 → 백열전구 빛 2, 사라진 98은 열(에너지 보존), 같은 밝기에 LED는 전기를 75% 이상 덜 쓰는 이유를 영상으로 정리합니다.",
+   "targets": [
+    {
+     "repo": "integrated-science-2",
+     "pages": "integrated-science-2",
+     "unit": "2-2",
+     "n": "03",
+     "role": "핵심"
+    },
+    {
+     "repo": "integrated-science-2",
+     "pages": "integrated-science-2",
+     "unit": "2-2",
+     "n": "02",
+     "role": "도입"
+    }
+   ]
+  },
+  {
+   "id": "GK58HyoiN2k",
+   "url": "https://youtube.com/shorts/GK58HyoiN2k",
+   "title": "1964년, 비둘기 똥 탓인 줄 알았던 잡음이 빅뱅이었다",
+   "label": "우주 배경 복사 영상",
+   "dur": "1분 41초",
+   "note": "비둘기 똥 잡음 추리 → 38만 년 전후(안개가 걷히듯 빛이 퍼져 나감) → 파장이 늘어 2.7K → 1948년 예측과 정상 우주론 비교까지, 빅뱅 우주론의 증거를 영상으로 정리합니다.",
+   "targets": [
+    {
+     "repo": "earth-science-2",
+     "pages": "earth-science-2",
+     "unit": "3-2",
+     "n": "04",
+     "role": "핵심"
+    },
+    {
+     "repo": "integrated-science-1",
+     "pages": "integrated-science-1",
+     "unit": "2-1",
+     "n": "01",
+     "role": "도입"
+    }
+   ],
+   "beyond": "우주 배경 복사는 통합과학1에서는 맛보기, 자세한 내용은 지구과학에서 배워요."
+  },
+  {
+   "id": "Psl5byWqemQ",
+   "url": "https://youtube.com/shorts/Psl5byWqemQ",
+   "title": "11월에 또 태풍? 올해만 32개 | 엘니뇨와 태풍의 연료 길",
+   "label": "태풍과 엘니뇨 영상",
+   "dur": "1분 0초",
+   "note": "올해 북서태평양 태풍 32개, 태풍의 연료(수증기·잠열), 뜨거워진 바다와 엘니뇨가 바꾼 태풍의 출발점과 경로를 위성 지도 모식도로 정리합니다.",
+   "targets": [
+    {
+     "repo": "earth-science-2",
+     "pages": "earth-science-2",
+     "unit": "1-1",
+     "n": "04",
+     "role": "핵심"
+    },
+    {
+     "repo": "earth-science-2",
+     "pages": "earth-science-2",
+     "unit": "1-2",
+     "n": "01",
+     "role": "도입"
+    },
+    {
+     "repo": "integrated-science-2",
+     "pages": "integrated-science-2",
+     "unit": "2-1",
+     "n": "03",
+     "role": "도입"
+    }
+   ]
+  },
+  {
+   "id": "QgkHpeV6q1I",
+   "url": "https://youtube.com/shorts/QgkHpeV6q1I",
+   "title": "신윤복 그림 속 달은 왜 거꾸로 빛날까?",
+   "label": "월하정인 부분월식 영상",
+   "dur": "42초",
+   "note": "그림 속 달이 초승달·그믐달이 아닌 이유(밝은 쪽은 해 쪽)와, 지구 본그림자가 달 아래쪽을 가리는 부분월식 가설(1793년 8월 21일 계산)을 영상으로 정리합니다.",
+   "targets": [
+    {
+     "repo": "earth-science-2",
+     "pages": "earth-science-2",
+     "unit": "3-1",
+     "n": "03",
+     "role": "핵심"
+    }
+   ]
+  },
+  {
+   "id": "8rruy5KxRZo",
+   "url": "https://youtube.com/shorts/8rruy5KxRZo",
+   "title": "풍선 42개로 4,900m까지 날아간 남자 | 진짜 '업'",
+   "label": "정원 의자 풍선 비행 영상",
+   "dur": "1분 24초",
+   "note": "높이 올라갈수록 기압이 낮아지는데도 풍선이 계속 뜨는 이유(위아래 기압 차이, 풍선 팽창)와 기온 감률을 1982년 실화로 정리합니다.",
+   "targets": [
+    {
+     "repo": "earth-system-2",
+     "pages": "earth-system-2",
+     "unit": "2-2",
+     "n": "03",
+     "role": "핵심"
+    },
+    {
+     "repo": "earth-system-2",
+     "pages": "earth-system-2",
+     "unit": "2-2",
+     "n": "02",
+     "role": "도입"
+    }
+   ]
+  },
+  {
+   "id": "B6J2hImTYzE",
+   "url": "https://youtube.com/shorts/B6J2hImTYzE",
+   "title": "화산 폭발의 기압파가 지구를 세 바퀴 넘게 돌았다, 「절규」의 하늘은?",
+   "label": "절규와 크라카타우 화산 영상",
+   "dur": "1분 26초",
+   "note": "1883년 크라카타우 분화의 기압 파동과 성층권 황산 방울(에어로졸), 파란 하늘과 붉은 노을의 원리(레일리 산란), 「절규」 하늘 해석을 영상으로 정리합니다.",
+   "targets": [
+    {
+     "repo": "earth-science-2",
+     "pages": "earth-science-2",
+     "unit": "1-2",
+     "n": "02",
+     "role": "핵심"
+    },
+    {
+     "repo": "earth-system-1",
+     "pages": "earth-system-1",
+     "unit": "1-2",
+     "n": "03",
+     "role": "도입"
+    },
+    {
+     "repo": "science-history-culture",
+     "pages": "science-history-culture",
+     "unit": "2",
+     "n": "02",
+     "role": "도입"
+    }
+   ]
+  },
+  {
+   "id": "XQREDEjHY_U",
+   "url": "https://youtube.com/shorts/XQREDEjHY_U",
+   "title": "같은 강원도인데 15도 차이? | 산을 넘으면 더워지는 바람, 높새바람",
+   "label": "높새바람(푄) 영상",
+   "dur": "1분 33초",
+   "note": "공기 덩어리가 태백산맥을 넘으며 건조·습윤 단열 감률, 상승 응결 고도, 단열 압축을 거치는 과정을 단계 기록 카드로 따라가고, 풍향(동풍·남서풍)에 따라 영서·영동 중 더운 쪽이 바뀌는 실제 사례(2016-05-20, 2023-05-16)를 비교합니다.",
+   "targets": [
+    {
+     "repo": "earth-system-2",
+     "pages": "earth-system-2",
+     "unit": "2-2",
+     "n": "02",
+     "role": "핵심"
+    }
+   ]
+  },
+  {
+   "id": "w76c_F-89-Q",
+   "url": "https://youtube.com/shorts/w76c_F-89-Q",
+   "title": "새 떼와 부딪히고 3분 32초, 엔진 잃은 여객기는 왜 떨어지지 않았을까?",
+   "label": "허드슨강 여객기 영상",
+   "dur": "1분 17초",
+   "note": "2009년 허드슨강의 기적으로 양력(날개 아래위 기압 차, 공기 흐름을 아래로 꺾는 반작용), 엔진 없이 높이를 내주며 나아가는 활공, 모의 비행으로 본 판단 시간 35초를 정리합니다.",
+   "targets": [
+    {
+     "repo": "integrated-science-1",
+     "pages": "integrated-science-1",
+     "unit": "3-2",
+     "n": "02",
+     "role": "도입"
+    }
+   ],
+   "beyond": "양력과 활공은 교육과정 밖 이야기예요. '힘과 운동' 도입용으로만 써요."
+  },
+  {
+   "id": "USWsewzGL7k",
+   "url": "https://youtube.com/shorts/USWsewzGL7k",
+   "title": "금성만큼 밝던 별이 1년 반 만에 사라졌다, 율곡이 본 '손님별'의 정체",
+   "label": "튀코 초신성 영상",
+   "dur": "1분 33초",
+   "note": "율곡의 『석담일기』와 튀코 브라헤가 본 1572년 새 별, 아리스토텔레스의 변하지 않는 하늘, 지구 자전으로 생기는 시차와 달만큼 가까웠다면 생겼을 약 1° 어긋남, 백색 왜성이 터진 Ia형 초신성, 튀코의 관측에서 케플러 법칙까지를 정리합니다.",
+   "targets": [
+    {
+     "repo": "planet-space-2",
+     "pages": "planet-space-2",
+     "unit": "2-1",
+     "n": "04",
+     "role": "핵심"
+    },
+    {
+     "repo": "science-history-culture",
+     "pages": "science-history-culture",
+     "unit": "1",
+     "n": "04",
+     "role": "핵심"
+    },
+    {
+     "repo": "integrated-science-1",
+     "pages": "integrated-science-1",
+     "unit": "2-1",
+     "n": "02",
+     "role": "도입"
+    }
+   ]
+  },
+  {
+   "id": "dEgRSohc29E",
+   "url": "https://youtube.com/shorts/dEgRSohc29E",
+   "title": "칠레 광부 33명, 가장 건조한 사막 아래가 왜 찜통이었을까?",
+   "label": "칠레 광부 33명 영상",
+   "dur": "1분 34초",
+   "note": "2010년 칠레 산호세 광산 매몰 사고로 지하 약 700m 갱도가 사막 아래인데도 30도가 넘었던 까닭(깊이 갈수록 오르는 땅속 온도, 1km마다 약 25℃ 계산 예시, 습도 90% 이상)과 17일을 버틴 배급·투표, 드릴 끝 쪽지, 구조 캡슐을 정리합니다.",
+   "targets": [
+    {
+     "repo": "integrated-science-1",
+     "pages": "integrated-science-1",
+     "unit": "3-1",
+     "n": "02",
+     "role": "도입"
+    }
+   ],
+   "beyond": "깊이 들어갈수록 뜨거워지는 지하 온도 이야기는 교과서보다 한 걸음 더 나간 내용이에요."
+  },
+  {
+   "id": "ST8C98gS40k",
+   "url": "https://youtube.com/shorts/ST8C98gS40k",
+   "title": "2만 4천 km 다가온 화요일 슈퍼문, 사진처럼 거대하지 않은 이유",
+   "label": "슈퍼문 영상",
+   "dur": "1분 22초",
+   "note": "2026년 11월 24일 슈퍼문(지구 중심에서 약 36만 km, 평균보다 약 2만 4천 km 가까움)으로 달의 타원 궤도(근지점·원지점), 겉보기 지름 약 13% 차이, 슈퍼문 사진이 거대해 보이는 원근 효과와 달 착시, 근지점 부근 보름의 기조력(평균 거리 때보다 약 20%↑)과 사리를 정리합니다.",
+   "targets": [
+    {
+     "repo": "planet-space-1",
+     "pages": "planet-space-1",
+     "unit": "1-2",
+     "n": "01",
+     "role": "핵심"
+    },
+    {
+     "repo": "earth-system-2",
+     "pages": "earth-system-2",
+     "unit": "2-1",
+     "n": "04",
+     "role": "도입"
+    }
+   ]
+  },
+  {
+   "id": "3Rog9rc-gFo",
+   "url": "https://youtube.com/shorts/3Rog9rc-gFo",
+   "title": "일식 시각 15분 틀렸다고 곤장, 조선은 왜 하늘 계산에 매달렸을까?",
+   "label": "세종 일식과 칠정산 영상",
+   "dur": "1분 18초",
+   "note": "1422년 세종실록에 남은 일식 예보 1각(약 15분) 오차와 곤장, 일식이 나라의 큰일이었던 까닭, 한양 기준으로 해와 달의 움직임을 계산한 역법 칠정산, 2035년 9월 2일 서울 부분일식 예고를 정리합니다.",
+   "targets": [
+    {
+     "repo": "science-history-culture",
+     "pages": "science-history-culture",
+     "unit": "1",
+     "n": "03",
+     "role": "핵심"
+    },
+    {
+     "repo": "earth-science-2",
+     "pages": "earth-science-2",
+     "unit": "3-1",
+     "n": "03",
+     "role": "도입"
+    },
+    {
+     "repo": "science-inquiry-1",
+     "pages": "science-inquiry-1",
+     "unit": "1-3",
+     "n": "02",
+     "role": "도입"
+    }
+   ]
+  },
+  {
+   "id": "54jif4InrXU",
+   "url": "https://youtube.com/shorts/54jif4InrXU",
+   "title": "이렇게 맑은 호수에 왜 물고기가 없을까? | 산성비와 중화 반응",
+   "label": "산성비·중화 영상",
+   "dur": "1분 7초",
+   "note": "산성비로 산성이 된 호수에서 물고기가 사라진 까닭, 수소 이온(H⁺)과 pH, 석회(염기)를 뿌려 되살리는 중화 반응을 영상으로 정리합니다.",
+   "targets": [
+    {
+     "repo": "integrated-science-2",
+     "pages": "integrated-science-2",
+     "unit": "1-2",
+     "n": "02",
+     "role": "핵심"
+    },
+    {
+     "repo": "integrated-science-2",
+     "pages": "integrated-science-2",
+     "unit": "1-2",
+     "n": "03",
+     "role": "도입"
+    }
+   ]
+  },
+  {
+   "id": "Ukn46oT5Dlk",
+   "url": "https://youtube.com/shorts/Ukn46oT5Dlk",
+   "title": "2,600년 전 전쟁을 멈춘 일식, 지금은 지구가 느려진 증거가 됐다",
+   "label": "할리스 강 일식 영상",
+   "dur": "1분 30초",
+   "note": "헤로도토스가 적은 기원전 585년 할리스 강 전투의 일식, 달 그림자가 달의 공전과 지구 자전으로 좁은 띠를 그리는 원리, 사로스 주기(18년 11일 8시간), 조석 마찰로 느려진 지구 자전(ΔT)을 영상으로 정리합니다.",
+   "targets": [
+    {
+     "repo": "earth-science-2",
+     "pages": "earth-science-2",
+     "unit": "3-1",
+     "n": "03",
+     "role": "핵심"
+    },
+    {
+     "repo": "science-history-culture",
+     "pages": "science-history-culture",
+     "unit": "1",
+     "n": "02",
+     "role": "도입"
+    },
+    {
+     "repo": "earth-system-2",
+     "pages": "earth-system-2",
+     "unit": "2-1",
+     "n": "04",
+     "role": "도입"
+    }
+   ],
+   "beyond": "조석 마찰로 하루가 조금씩 길어진다는 내용은 교육과정 밖 심화예요."
+  },
+  {
+   "id": "dNgUi0S6Nak",
+   "url": "https://youtube.com/shorts/dNgUi0S6Nak",
+   "title": "참새 20억 마리를 잡았더니, 이듬해 벌레가 들끓었다 | 생태 피라미드",
+   "label": "참새와 생태 피라미드 영상",
+   "dur": "1분 12초",
+   "note": "1958년 참새 박멸 뒤 벌레가 늘어난 사례로 먹이 관계와 생태 피라미드, 단계마다 약 10%만 넘어가는 에너지, 위 단계가 빠질 때 생태계 평형이 깨지는 과정을 영상으로 정리합니다.",
+   "targets": [
+    {
+     "repo": "integrated-science-2",
+     "pages": "integrated-science-2",
+     "unit": "2-1",
+     "n": "02",
+     "role": "핵심"
+    }
+   ]
+  },
+  {
+   "id": "3gwpFrONS5g",
+   "url": "https://youtube.com/shorts/3gwpFrONS5g",
+   "title": "배가 멈춰 말까지 바다에 던졌다는 위도 30°, 사막도 왜 여기 있을까?",
+   "label": "대기 대순환(말 위도) 영상",
+   "dur": "1분 48초",
+   "note": "범선 시대 말 위도(아열대 고압대) 전설에서 출발해, 위도 30° 사막 띠, 기압대 4개(적도 저압대·아열대 고압대·한대 전선대·극 고압대), 해들리·극 순환(직접 순환)과 페렐 순환(간접 순환), 자전 때문에 고리가 셋인 이유, 무역풍·편서풍·극동풍을 정리합니다.",
+   "targets": [
+    {
+     "repo": "integrated-science-1",
+     "pages": "integrated-science-1",
+     "unit": "3-1",
+     "n": "02",
+     "role": "도입"
+    },
+    {
+     "repo": "earth-science-2",
+     "pages": "earth-science-2",
+     "unit": "1-1",
+     "n": "01",
+     "role": "도입"
+    },
+    {
+     "repo": "earth-system-2",
+     "pages": "earth-system-2",
+     "unit": "2-1",
+     "n": "01",
+     "role": "도입"
+    }
+   ]
+  },
+  {
+   "id": "BSOL0veq208",
+   "url": "https://youtube.com/shorts/BSOL0veq208",
+   "title": "제갈량이 빌린 바람? 한겨울 적벽에 남동풍이 불 확률은 3%",
+   "label": "적벽대전 남동풍 영상",
+   "dur": "1분 15초",
+   "note": "적벽대전(208)의 하룻밤 남동풍에서 출발해, 겨울 장강의 보통 바람인 북서풍, 북반구 저기압 주변 바람(시계 반대 회전), 다가오는 저기압 앞쪽(동쪽)에 부는 남동풍, 저기압이 지날 때 남동풍 → 비바람 → 북서풍으로 바뀌는 순서를 정리합니다.",
+   "targets": [
+    {
+     "repo": "earth-science-2",
+     "pages": "earth-science-2",
+     "unit": "1-1",
+     "n": "03",
+     "role": "도입"
+    },
+    {
+     "repo": "earth-system-2",
+     "pages": "earth-system-2",
+     "unit": "2-2",
+     "n": "04",
+     "role": "도입"
+    }
+   ]
+  },
+  {
+   "id": "FuJ7dCLp9MU",
+   "url": "https://youtube.com/shorts/FuJ7dCLp9MU",
+   "title": "노르망디 상륙, 2주 늦었으면 20년 만의 최악 폭풍을 만났다",
+   "label": "노르망디 상륙 고기압 영상",
+   "dur": "1분 6초",
+   "note": "노르망디 상륙(1944) 날씨 예보에서 출발해, 기압 상승 = 고기압 접근, 고기압의 하강 기류 → 공기가 데워짐 → 구름 소산·구름 바닥 상승, 등압선 간격이 넓으면 약한 바람·낮은 파도, 두 저기압 사이에 끼어든 고기압 마루를 정리합니다.",
+   "targets": [
+    {
+     "repo": "earth-science-2",
+     "pages": "earth-science-2",
+     "unit": "1-1",
+     "n": "03",
+     "role": "핵심"
+    },
+    {
+     "repo": "earth-system-2",
+     "pages": "earth-system-2",
+     "unit": "2-2",
+     "n": "04",
+     "role": "도입"
+    }
+   ]
+  },
+  {
+   "id": "WkZdDjN0LkQ",
+   "url": "https://youtube.com/shorts/WkZdDjN0LkQ",
+   "title": "나폴레옹 42만 대군을 먼저 무너뜨린 건 겨울이 아니었다",
+   "label": "나폴레옹 러시아 원정 대륙성 기후 영상",
+   "dur": "1분 10초",
+   "note": "나폴레옹 러시아 원정(1812)에서 출발해, 땅과 물의 비열 차이 → 해양성 기후(기온 차 작음)와 대륙성 기후(기온 차 큼), 바다에서 먼 내륙의 여름 더위, 구름 없는 맑은 밤의 복사 냉각을 정리합니다.",
+   "targets": [
+    {
+     "repo": "climate-change-ecology",
+     "pages": "climate-change-ecology",
+     "unit": "1",
+     "n": "01",
+     "role": "핵심"
+    }
+   ]
+  },
+  {
+   "id": "viapYwoLVuQ",
+   "url": "https://youtube.com/shorts/viapYwoLVuQ",
+   "title": "서울은 맑은데 전북엔 폭설? | 해기차와 구름거리",
+   "label": "서해안형 폭설 영상",
+   "dur": "1분 28초",
+   "note": "찬 공기가 따뜻한 서해를 지나며 데워지고 수증기를 얻어(해기차) 솟아오르면 구름거리가 생겨 서해안·호남에 눈이 몰리는 까닭을 위성사진으로 정리합니다.",
+   "targets": [
+    {
+     "repo": "earth-science-2",
+     "pages": "earth-science-2",
+     "unit": "1-1",
+     "n": "04",
+     "role": "핵심"
+    },
+    {
+     "repo": "earth-system-2",
+     "pages": "earth-system-2",
+     "unit": "2-2",
+     "n": "02",
+     "role": "핵심"
+    }
+   ]
+  },
+  {
+   "id": "cD9O6rLIPSo",
+   "url": "https://youtube.com/shorts/cD9O6rLIPSo",
+   "title": "다리가 먼저 어는 건 바람 때문이 아니다, 답은 다리 '밑'에 있다",
+   "label": "다리 결빙(블랙아이스) 영상",
+   "dur": "1분 3초",
+   "note": "맑은 밤 복사 냉각, 땅에 저장된 열이 도로를 데우는 전도, 위아래로 열을 잃는 다리, 블랙아이스를 영상으로 정리합니다.",
+   "targets": [
+    {
+     "repo": "earth-system-2",
+     "pages": "earth-system-2",
+     "unit": "2-2",
+     "n": "01",
+     "role": "도입"
+    }
+   ],
+   "beyond": "다리 위아래로 열을 잃는 원리(열전달)는 교과서보다 한 걸음 더 나간 생활 과학이에요."
+  },
+  {
+   "id": "pChE6LTIEOE",
+   "url": "https://youtube.com/shorts/pChE6LTIEOE",
+   "title": "가미카제, 달력만 봐도 알 수 있었던 바람",
+   "label": "여몽 원정 태풍 위험 반원 영상",
+   "dur": "1분 6초",
+   "note": "1281년 여몽 연합군 일본 원정을 덮친 태풍(가미카제)에서 출발해, 8월 = 태풍 철, 늦여름 태풍의 길(남쪽 바다 → 북쪽으로 휨), 북반구 태풍의 회전 방향(시계 반대)과 진행 방향, 진행 방향 오른쪽 위험 반원·왼쪽 안전 반원(가항 반원), 태풍이 쓰시마 쪽을 지날 때 이마리 만이 위험 반원에 든 까닭을 위성 지도 모식도로 정리합니다.",
+   "targets": [
+    {
+     "repo": "earth-science-2",
+     "pages": "earth-science-2",
+     "unit": "1-1",
+     "n": "04",
+     "role": "핵심"
+    }
+   ]
+  },
+  {
+   "id": "SdSjmnbBrxk",
+   "url": "https://youtube.com/shorts/SdSjmnbBrxk",
+   "title": "온도계는 영하 2도, 몸은 영하 10도? 바람이 가져간 건 공기가 아니었다",
+   "label": "체감온도(바람과 열 손실) 영상",
+   "dur": "58초",
+   "note": "같은 영하 2도라도 바람이 불면 더 춥게 느끼는 까닭을, 피부 위 따뜻한 공기층(경계층)을 바람이 걷어 가 몸의 열을 더 빨리 잃는 과정과 기상청 체감온도 식(기온·풍속)으로 정리합니다. 바람이 불어도 자동차·수도관은 기온 아래로 식지 않는다는 점도 다룹니다.",
+   "targets": [
+    {
+     "repo": "earth-system-2",
+     "pages": "earth-system-2",
+     "unit": "2-2",
+     "n": "01",
+     "role": "도입"
+    }
+   ],
+   "beyond": "체감온도는 교육과정 밖 생활 과학이에요. 열 출입 도입용으로 써요."
+  },
+  {
+   "id": "BdMGBGmZSvE",
+   "url": "https://youtube.com/shorts/BdMGBGmZSvE",
+   "title": "같은 '녹'인데 손난로만 50도, 녹슨 대문은 왜 차가울까",
+   "label": "손난로(철의 산화와 발열 속도) 영상",
+   "dur": "1분 34초",
+   "note": "손난로와 녹슨 대문은 둘 다 철이 산화(녹스는) 중인데 왜 손난로만 뜨거운지를, 철 1그램이 녹슬 때 나오는 열은 거의 같고 다른 것은 열이 나오는 속도라는 점으로 풀어 줍니다. 철 가루(표면적), 소금물과 숯 가루(반응 촉진), 속봉지의 작은 구멍(산소 조절)이 발열 속도를 맞추는 과정과 미군 발 난로·1978년 손난로 이야기를 담았습니다. 저온 화상 주의도 함께.",
+   "targets": [
+    {
+     "repo": "integrated-science-2",
+     "pages": "integrated-science-2",
+     "unit": "1-2",
+     "n": "03",
+     "role": "핵심"
+    },
+    {
+     "repo": "integrated-science-2",
+     "pages": "integrated-science-2",
+     "unit": "1-2",
+     "n": "01",
+     "role": "핵심"
+    }
+   ]
+  },
+  {
+   "id": "CT2NZHZz4xo",
+   "url": "https://youtube.com/shorts/CT2NZHZz4xo",
+   "title": "피는 4,600만 년을 버텼는데, DNA는 왜 사라졌을까?",
+   "label": "쥬라기 공원 DNA(DNA 반감기와 화석) 영상",
+   "dur": "1분 20초",
+   "note": "「쥬라기 공원」처럼 호박이나 화석 속 DNA로 공룡을 되살릴 수 있는지를 따져 봅니다. 4,600만 년 된 모기 화석의 배 속에는 피 분자(헴)에서 온 성분이 남았지만 DNA는 없었던 까닭을, 뉴질랜드 모아 뼈로 잰 DNA 반감기(약 521년, 약 13℃ 땅속 기준 추정)로 계산해 보여 줍니다. 새를 뺀 공룡이 약 6,600만 년 전 멸종했다는 점과 새가 살아남은 공룡의 한 갈래라는 점도 다룹니다.",
+   "targets": [
+    {
+     "repo": "earth-science-2",
+     "pages": "earth-science-2",
+     "unit": "2-1",
+     "n": "02",
+     "role": "도입"
+    },
+    {
+     "repo": "integrated-science-1",
+     "pages": "integrated-science-1",
+     "unit": "2-2",
+     "n": "03",
+     "role": "도입"
+    }
+   ],
+   "beyond": "DNA '반감기'는 분해 속도를 말하는 것으로, 방사성 동위 원소의 반감기와는 다른 개념이에요. 비교 소재로 써요."
+  },
+  {
+   "id": "8gIZWGssRbo",
+   "url": "https://youtube.com/shorts/8gIZWGssRbo",
+   "title": "똑같이 담근 김치 두 통, 하나만 사흘 만에 시어 버린 이유",
+   "label": "김치와 젖산균 영상",
+   "dur": "1분 16초",
+   "note": "기상청 김장 적기(하루 평균 4℃ 이하)와 젖산균의 속도: 온도가 높을수록 빨라지는 발효, 시큼한 맛(산)과 이산화 탄소, 바다가 늦게 식어 지역마다 다른 첫추위를 영상으로 정리합니다.",
+   "targets": [
+    {
+     "repo": "integrated-science-1",
+     "pages": "integrated-science-1",
+     "unit": "3-3",
+     "n": "01",
+     "role": "핵심"
+    },
+    {
+     "repo": "integrated-science-2",
+     "pages": "integrated-science-2",
+     "unit": "1-2",
+     "n": "02",
+     "role": "도입"
+    }
+   ]
+  },
+  {
+   "id": "BOZRIMbUuB0",
+   "url": "https://youtube.com/shorts/BOZRIMbUuB0",
+   "title": "눈 한 송이 안 왔는데 스키장이 문을 연 이유는?",
+   "label": "인공눈(증발 냉각과 습구 온도) 영상",
+   "dur": "1분 11초",
+   "note": "기온이 영상 1도인데도 스키장이 눈을 만든 까닭을, 물방울이 증발하며 열을 빼앗는 증발 냉각(흡열)과 습구 온도, 압축 공기가 팽창하며 식어 얼음 씨앗이 생기는 과정(단열 팽창)으로 정리합니다. 같은 기온이라도 습도가 낮아야 눈이 된다는 점을 다룹니다.",
+   "targets": [
+    {
+     "repo": "integrated-science-2",
+     "pages": "integrated-science-2",
+     "unit": "1-2",
+     "n": "03",
+     "role": "핵심"
+    },
+    {
+     "repo": "earth-system-2",
+     "pages": "earth-system-2",
+     "unit": "2-2",
+     "n": "02",
+     "role": "도입"
+    }
+   ],
+   "beyond": "습구 온도라는 말은 교육과정 밖 용어예요."
+  },
+  {
+   "id": "l4OiBXZjQ3g",
+   "url": "https://youtube.com/shorts/l4OiBXZjQ3g",
+   "title": "번개 맞은 여객기, 왜 아무도 비명을 안 지를까?",
+   "label": "번개 맞은 여객기(도체와 패러데이 새장) 영상",
+   "dur": "55초",
+   "note": "여객기가 번개를 맞아도 기내가 안전한 까닭을, 전류가 금속 겉면(도체)만 타고 흐르는 패러데이 새장 원리로 정리합니다. 뇌우 속 전하를 띤 구름에서 비행기 날개 끝의 불꽃이 번개로 자라는 과정, 조종사가 뇌우를 피해 돌아가는 까닭도 다룹니다.",
+   "targets": [
+    {
+     "repo": "integrated-science-1",
+     "pages": "integrated-science-1",
+     "unit": "2-2",
+     "n": "04",
+     "role": "핵심"
+    },
+    {
+     "repo": "earth-science-2",
+     "pages": "earth-science-2",
+     "unit": "1-1",
+     "n": "04",
+     "role": "도입"
+    }
+   ],
+   "beyond": "패러데이 새장(전기 차폐)은 교육과정 밖 심화예요."
+  },
+  {
+   "id": "tmcG4Z48jH8",
+   "url": "https://youtube.com/shorts/tmcG4Z48jH8",
+   "title": "우리 집 화분도 소리를 낸다? 물이 모자라면 들리는 '딸깍'",
+   "label": "식물 소리(물 부족과 초음파 딸깍) 영상",
+   "dur": "1분 1초",
+   "note": "물이 모자란 토마토가 한 시간에 약 35번 초음파(약 50kHz)를 낸다는 실험을, 물 준 식물·빈 화분과 비교한 대조 실험과 사람이 들을 수 있는 소리 범위(약 16kHz까지)로 정리합니다. 물관에 공기 방울이 생기는 설명이 유력하지만 아직 확정은 아니라는 점, 비생물 요소인 물이 식물에 주는 영향을 다룹니다.",
+   "targets": [
+    {
+     "repo": "science-inquiry-1",
+     "pages": "science-inquiry-1",
+     "unit": "1-2",
+     "n": "02",
+     "role": "도입"
+    },
+    {
+     "repo": "integrated-science-2",
+     "pages": "integrated-science-2",
+     "unit": "2-1",
+     "n": "01",
+     "role": "도입"
+    }
+   ]
+  },
+  {
+   "id": "rCVbJMtN6zw",
+   "url": "https://youtube.com/shorts/rCVbJMtN6zw",
+   "title": "이웃 500명이 숨진 거리, 양조장 일꾼 70명은 왜 쓰러지지 않았을까",
+   "label": "1854 런던 콜레라(존 스노의 역학 조사) 영상",
+   "dur": "59초",
+   "note": "1854년 런던 소호 콜레라 때 의사 존 스노가 환자 위치를 지도에 점으로 찍고, 구빈원·양조장 같은 '예외'를 찾아 감염원이 공기가 아니라 펌프 물임을 밝힌 과정을 따라갑니다. 기록·시각화·예외 분석으로 감염 경로를 추적하는 역학 조사의 기본을 다룹니다.",
+   "targets": [
+    {
+     "repo": "integrated-science-2",
+     "pages": "integrated-science-2",
+     "unit": "3-1",
+     "n": "01",
+     "role": "핵심"
+    },
+    {
+     "repo": "science-history-culture",
+     "pages": "science-history-culture",
+     "unit": "2",
+     "n": "03",
+     "role": "핵심"
+    },
+    {
+     "repo": "science-inquiry-1",
+     "pages": "science-inquiry-1",
+     "unit": "1-2",
+     "n": "03",
+     "role": "도입"
+    }
+   ]
+  },
+  {
+   "id": "jZLqEwlKeMI",
+   "url": "https://youtube.com/shorts/jZLqEwlKeMI",
+   "title": "가장 밝게 빛나는 금성, 왜 보름달 모양이 아닐까?",
+   "label": "금성의 위상(손톱 모양 금성과 지동설) 영상",
+   "dur": "1분 10초",
+   "note": "금성이 가장 밝을 때 망원경으로 보면 4분의 1쯤만 빛나는 손톱 모양인 이유를, 빛 받는 면의 비율과 지구까지의 거리로 풀어 봅니다. 1610년 갈릴레이가 관측한 금성의 위상 변화가 프톨레마이오스의 천동설로는 설명되지 않아 지동설의 결정적 증거가 된 과정과 내행성의 이각·관측 조건을 다룹니다.",
+   "targets": [
+    {
+     "repo": "science-inquiry-1",
+     "pages": "science-inquiry-1",
+     "unit": "1-1",
+     "n": "02",
+     "role": "핵심"
+    },
+    {
+     "repo": "science-history-culture",
+     "pages": "science-history-culture",
+     "unit": "1",
+     "n": "04",
+     "role": "핵심"
+    },
+    {
+     "repo": "earth-science-2",
+     "pages": "earth-science-2",
+     "unit": "3-1",
+     "n": "02",
+     "role": "도입"
+    }
+   ],
+   "beyond": "내행성의 이각과 관측 조건은 지구과학에서 더 자세히 배워요."
+  },
+  {
+   "id": "e3_HmBoooDo",
+   "url": "https://youtube.com/shorts/e3_HmBoooDo",
+   "title": "단풍도 낙엽도 나무가 일부러 한다? 가을 나무의 숨은 계획",
+   "label": "단풍과 낙엽(잎의 색소와 떨켜) 영상",
+   "dur": "1분 14초",
+   "note": "가을에 엽록소가 분해되면 숨어 있던 카로티노이드(노란색)가 드러나고, 햇빛을 많이 받은 잎에서는 안토시아닌(빨간색)이 새로 만들어지는 과정, 잎자루에 떨켜를 만들어 나무가 스스로 잎을 떼어 내는 이유를 정리합니다. 광합성 색소와, 온도·빛 같은 비생물 요소의 계절 변화에 맞춘 식물의 적응을 다룹니다.",
+   "targets": [
+    {
+     "repo": "integrated-science-2",
+     "pages": "integrated-science-2",
+     "unit": "2-1",
+     "n": "01",
+     "role": "핵심"
+    }
+   ],
+   "beyond": "카로티노이드·안토시아닌 같은 색소 이름과 떨켜는 교과서보다 한 걸음 더 나간 내용이에요."
+  },
+  {
+   "id": "HGJUe9mAvHE",
+   "url": "https://youtube.com/shorts/HGJUe9mAvHE",
+   "title": "공룡이 사라진 높이의 흙, 왜 우주 금속이 30배였을까?",
+   "label": "이리듐 점토층(소행성 충돌과 대멸종) 영상",
+   "dur": "1분 19초",
+   "note": "약 6,600만 년 전 중생대 말 경계 점토층에서 이리듐이 주변 암석의 약 30배로 나온 사실로부터 앨버레즈 부자가 소행성 충돌설을 세우고, 1991년 칙술루브 충돌구로 확인되기까지의 과정을 다룹니다. 경계층 위아래의 화석 변화, 세계 여러 곳에서 같은 층이 나타나는 지층 대비, 충돌 뒤 광합성 중단과 먹이 사슬 붕괴로 이어진 대멸종을 정리합니다.",
+   "targets": [
+    {
+     "repo": "integrated-science-2",
+     "pages": "integrated-science-2",
+     "unit": "1-1",
+     "n": "01",
+     "role": "핵심"
+    },
+    {
+     "repo": "earth-science-2",
+     "pages": "earth-science-2",
+     "unit": "2-1",
+     "n": "03",
+     "role": "핵심"
+    },
+    {
+     "repo": "planet-space-1",
+     "pages": "planet-space-1",
+     "unit": "1-1",
+     "n": "03",
+     "role": "도입"
+    }
+   ]
+  },
+  {
+   "id": "46hNcvB2v3s",
+   "url": "https://youtube.com/shorts/46hNcvB2v3s",
+   "title": "비행기에서 본 무지개는 왜 동그라미일까?",
+   "label": "무지개(빗방울 속 빛의 굴절·반사와 분산) 영상",
+   "dur": "1분 0초",
+   "note": "햇빛이 빗방울 속에서 굴절·반사되며 색깔마다 꺾이는 각도가 달라지는 분산 때문에 무지개가 생기고, 무지개가 관찰자의 눈을 꼭짓점으로 하는 약 42도 빛의 원뿔이라 걸어가도 닿지 않는 이유를 다룹니다. 데카르트가 물 채운 유리공을 빗방울 모형으로 써서 무지개를 탐구한 과정과, 비행기에서는 원 전체가 보이는 이유를 정리합니다.",
+   "targets": [
+    {
+     "repo": "science-inquiry-1",
+     "pages": "science-inquiry-1",
+     "unit": "1-4",
+     "n": "02",
+     "role": "핵심"
+    }
+   ],
+   "beyond": "무지개가 42도 원뿔이라는 계산은 교육과정 밖 심화예요."
+  }
+ ]
+}

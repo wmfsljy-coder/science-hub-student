@@ -1,0 +1,5 @@
+# 학생용 공개 자료: 검색·AI 모두 허용
+User-agent: *
+Allow: /
+
+Sitemap: https://science-hub-student.pages.dev/sitemap.xml
