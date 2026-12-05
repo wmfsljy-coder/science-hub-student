@@ -10,17 +10,17 @@
 - 이용 조건: CC BY-NC-SA(비영리, 출처 표시, 같은 조건).
 
 ## 어디서부터 보면 되나
-- 첫 화면: https://science-hub-student.pages.dev/
-- 통합과학1: https://science-hub-student.pages.dev/integrated-science-1/
-- 통합과학2: https://science-hub-student.pages.dev/integrated-science-2/
-- 과학탐구실험1: https://science-hub-student.pages.dev/science-inquiry-1/
-- 과학탐구실험2: https://science-hub-student.pages.dev/science-inquiry-2/
-- 지구과학: https://science-hub-student.pages.dev/earth-science-2/
-- 지구시스템과학1: https://science-hub-student.pages.dev/earth-system-1/
-- 지구시스템과학2: https://science-hub-student.pages.dev/earth-system-2/
-- 행성우주과학1: https://science-hub-student.pages.dev/planet-space-1/
-- 행성우주과학2: https://science-hub-student.pages.dev/planet-space-2/
-- 과학의 역사와 문화: https://science-hub-student.pages.dev/science-history-culture/
-- 융합과학 탐구: https://science-hub-student.pages.dev/convergence-science-inquiry/
-- 기후변화와 환경생태: https://science-hub-student.pages.dev/climate-change-ecology/
-- 전체 주소 목록: https://science-hub-student.pages.dev/sitemap.xml
+- 첫 화면: https://wmfsljy-coder.github.io/science-hub-student/
+- 통합과학1: https://wmfsljy-coder.github.io/science-hub-student/integrated-science-1/
+- 통합과학2: https://wmfsljy-coder.github.io/science-hub-student/integrated-science-2/
+- 과학탐구실험1: https://wmfsljy-coder.github.io/science-hub-student/science-inquiry-1/
+- 과학탐구실험2: https://wmfsljy-coder.github.io/science-hub-student/science-inquiry-2/
+- 지구과학: https://wmfsljy-coder.github.io/science-hub-student/earth-science-2/
+- 지구시스템과학1: https://wmfsljy-coder.github.io/science-hub-student/earth-system-1/
+- 지구시스템과학2: https://wmfsljy-coder.github.io/science-hub-student/earth-system-2/
+- 행성우주과학1: https://wmfsljy-coder.github.io/science-hub-student/planet-space-1/
+- 행성우주과학2: https://wmfsljy-coder.github.io/science-hub-student/planet-space-2/
+- 과학의 역사와 문화: https://wmfsljy-coder.github.io/science-hub-student/science-history-culture/
+- 융합과학 탐구: https://wmfsljy-coder.github.io/science-hub-student/convergence-science-inquiry/
+- 기후변화와 환경생태: https://wmfsljy-coder.github.io/science-hub-student/climate-change-ecology/
+- 전체 주소 목록: https://wmfsljy-coder.github.io/science-hub-student/sitemap.xml

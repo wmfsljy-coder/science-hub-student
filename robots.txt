@@ -2,4 +2,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://science-hub-student.pages.dev/sitemap.xml
+Sitemap: https://wmfsljy-coder.github.io/science-hub-student/sitemap.xml
