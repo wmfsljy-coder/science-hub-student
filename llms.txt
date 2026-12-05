@@ -11,6 +11,7 @@
 
 ## 어디서부터 보면 되나
 - 첫 화면: https://wmfsljy-coder.github.io/science-hub-student/
+- 과학 인물·개념 사전(과학자 65명, 법칙·개념 109개, 나오는 단원 링크): https://wmfsljy-coder.github.io/science-hub-student/dictionary/
 - 통합과학1: https://wmfsljy-coder.github.io/science-hub-student/integrated-science-1/
 - 통합과학2: https://wmfsljy-coder.github.io/science-hub-student/integrated-science-2/
 - 과학탐구실험1: https://wmfsljy-coder.github.io/science-hub-student/science-inquiry-1/
