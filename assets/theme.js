@@ -15,8 +15,6 @@
      로그인 토큰은 줄에 적지 않는다 — 보내는 순간의 로그인에서 붙인다(로그아웃했으면 빈칸 → 뒷단이 거절한다).
    · 받기 read(열쇠, 요청, 받으면, 못 받으면): 마지막으로 받은 것(localStorage 'sth-netc-…')을 먼저 주고(stale), 새로 받으면 다시 준다.
    · 상태는 window 의 'sth-net' 이벤트({ key, st: wait|sending|retry|ok|bad, info })와 status(열쇠)로 알 수 있다. */
-/* 배포판: 사이트 뿌리 주소(이 파일 위치 기준) — 저장소 이름이 무엇이든 상대 주소로 */
-window.STH_ROOT = window.STH_ROOT || (function (s) { try { return new URL("../", s.src).href; } catch (e) { return "/"; } })(document.currentScript || {});
 (function () {
   "use strict";
   if (window.sthNet) return;
@@ -209,13 +207,13 @@ window.STH_ROOT = window.STH_ROOT || (function (s) { try { return new URL("../",
      교사 허브를 한 번 연 기기(sth-teacher=1)와 교사 미리 보기 주소(?open=1)에서만 보인다.
      CSS 가 기본으로 숨겨 두고, 교사 기기이면 <html class="sth-teacher"> 로 다시 보이게 한다. */
   var TEACHER = false;
-  try { TEACHER = null === "1"; } catch (e) {}
-  if (false) TEACHER = true;
+  try { TEACHER = localStorage.getItem("sth-teacher") === "1"; } catch (e) {}
+  if (/[?&]open=1/.test(location.search)) TEACHER = true;
   window.STH_TEACHER = TEACHER;
   if (TEACHER) root.classList.add("sth-teacher");
   /* 과목 전체 QR(주소 끝 ?all=1)로 들어온 학생: 그 과목의 단원 목록을 보고, 단원 안에서 ‘← 과목’ 으로 목록에 돌아올 수 있다.
      같은 탭(sessionStorage) 동안만. 단원 QR·소단원 QR 로 들어온 학생은 지금처럼 그 단원만 본다. */
-  var SUBJ = ((function () { var r = new URL((window.STH_ROOT || "/"), location.href).pathname, m = /^[^\/]+\//.exec(location.pathname.slice(r.length)); return m ? [r + m[0]] : null; })() || ["/"])[0], ALL = /[?&]all=1/.test(location.search);
+  var SUBJ = (/^\/[^\/]+\//.exec(location.pathname) || ["/"])[0], ALL = /[?&]all=1/.test(location.search);
   try { if (ALL) sessionStorage.setItem("sth-all", SUBJ); ALL = sessionStorage.getItem("sth-all") === SUBJ; } catch (e) {}
   window.STH_ALL = ALL;
   if (ALL && !TEACHER) root.classList.add("sth-all");
@@ -225,7 +223,7 @@ window.STH_ROOT = window.STH_ROOT || (function (s) { try { return new URL("../",
     var fence = function () {
       Array.prototype.forEach.call(document.querySelectorAll("a[href]"), function (a) {
         var u; try { u = new URL(a.getAttribute("href"), location.href); } catch (e) { return; }
-        var ours = u.host === location.host || u.host === location.host;
+        var ours = u.host === location.host || u.host === "wmfsljy-coder.github.io";
         if (!ours || u.pathname.indexOf(SUBJ) === 0) return;
         if (a.classList.contains("home") && !a.classList.contains("hub")) { a.href = SUBJ; a.textContent = "← 단원 목록"; return; }
         a.style.display = "none"; a.setAttribute("aria-hidden", "true");
@@ -300,7 +298,7 @@ window.STH_ROOT = window.STH_ROOT || (function (s) { try { return new URL("../",
     if (!TEACHER) return;
     var a = document.createElement("a");
     a.className = "home hub";
-    a.href = "" + (window.STH_ROOT || "/") + "";
+    a.href = "https://wmfsljy-coder.github.io/science-teacher-hub-qtrqwc/";
     a.textContent = "← 허브";
     a.style.marginRight = "10px";
     var home = brand.querySelector("a.home");
@@ -984,7 +982,7 @@ window.STH_ROOT = window.STH_ROOT || (function (s) { try { return new URL("../",
     }
     if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", start); else start();
   })();
-  /* ---------- 입장 QR: 🎒 학생 QR 과 🧑‍🏫 교사 QR (버튼은 교사 기기에서만) ----------
+  /* ---------- 입장 QR: 🎒 학생 QR (버튼은 교사 기기에서만) — 🧑‍🏫 교사 QR 은 2026-12-19 선생님 말씀으로 뺐다(아래 설명의 교사 QR 줄은 예전 기록) ----------
      두 갈래를 색·꼬리표·말로 확실히 나눈다. 화면 가득 띄우는 창 맨 위에 늘 [갈래 꼬리표 · 과목 · 단원 · 소단원].
      · 🎒 학생 QR(초록): 단원 = 단원 주소 · 소단원 = 단원 주소?sec=02 · 과목 = 과목 첫 화면?all=1.
        교사용 꼬리(open·mode·key·show·teacher …)는 늘 뺀다 — 주소를 처음부터 다시 만들고 sec·all 만 남긴다.
@@ -1000,7 +998,7 @@ window.STH_ROOT = window.STH_ROOT || (function (s) { try { return new URL("../",
      window.sthUnitQR("teacher"?) · window.sthSecQR(소단원, 이름, "teacher"?) · window.sthStudentUrl(주소) */
   (function () {
     var SELF = (document.currentScript && document.currentScript.src) || "";
-    var HUB = "" + (window.STH_ROOT || "/") + "";
+    var HUB = "https://wmfsljy-coder.github.io/science-teacher-hub-qtrqwc/";
     function load(cb) {
       if (window.qrcode) { cb(); return; }
       var s = document.createElement("script");
@@ -1014,7 +1012,7 @@ window.STH_ROOT = window.STH_ROOT || (function (s) { try { return new URL("../",
     /* 주소 첫 칸 = 과목 폴더(원본 Pages 이름은 끝에 -xxxxxx 가 붙음) */
     function repoOf(name) { return String(name || "").replace(/-(?=[a-z]*\d)[a-z0-9]{6}$/, ""); }
     function here() {
-      var p = location.pathname.slice(new URL((window.STH_ROOT || "/"), location.href).pathname.length - 1).split("/");
+      var p = location.pathname.split("/");
       return { repo: repoOf(p[1]), slug: p[2] && !/\.html?$/.test(p[2]) ? p[2] : "" };
     }
     /* 배포판의 반 연결(share-config.js 가 STH_CONN_FROM 을 "config"·"device" 로 정함). 원본은 늘 없음 */
@@ -1033,8 +1031,17 @@ window.STH_ROOT = window.STH_ROOT || (function (s) { try { return new URL("../",
     }
     window.sthStudentUrl = function (u) { return studentUrl(u, ""); };
     var TEACH_HINT = "교사 미리 보기(교사 안내·시연 모드)가 열립니다. 교사 휴대폰으로만 찍으세요.";
-    function teacherUnit() { return []; }
-    function teacherSubject() { return []; }
+    function teacherUnit(base, repo, slug, sec) {
+      var t = [{ label: sec ? "소단원 교사 미리 보기" : "단원 교사 미리 보기", url: base + (sec ? "?sec=" + sec + "&open=1" : "?open=1"), hint: TEACH_HINT }];
+      if (repo && slug) t.push({ label: "지도안·QR (허브)", url: HUB + "u/" + repo + "/" + slug + "/plan/", hint: "허브의 이 단원 지도안·QR 화면이 열립니다. 교사 휴대폰으로만 찍으세요." });
+      return t;
+    }
+    function teacherSubject(front, repo) {
+      var t = [];
+      if (repo) t.push({ label: "허브 과목 화면", url: HUB + "c/" + repo + "/", hint: "허브의 이 과목 화면(단원별 지도안·QR)이 열립니다. 교사 휴대폰으로만 찍으세요." });
+      t.push({ label: "과목 첫 화면(교사 보기)", url: front + "?open=1", hint: "과목 첫 화면이 교사 보기로 열립니다(단원 QR 버튼이 보임). 교사 휴대폰으로만 찍으세요." });
+      return t;
+    }
     function studentHint(url) {
       return /[?&]all=1/.test(url) ? "휴대폰 카메라로 찍으면 이 과목의 단원 목록이 열립니다. 학생은 목록에서 단원을 골라 들어가고, 단원 안의 ‘← 과목’으로 목록에 돌아옵니다."
         : /[?&]sec=/.test(url) ? "휴대폰 카메라로 찍으면 이 소단원이 바로 열립니다. 다른 소단원으로도 옮겨 갈 수 있습니다."
@@ -1043,7 +1050,7 @@ window.STH_ROOT = window.STH_ROOT || (function (s) { try { return new URL("../",
     var pickCls = "";   /* 학생 QR 에 넣을 반(이 화면을 닫을 때까지 기억) */
     /* 화면 가득 QR 창 — set.kind 가 "teacher" 라도 교사 기기가 아니면 학생 QR 만 */
     window.sthQRSet = function (set) {
-      var canT = !!(TEACHER && set.teacher && set.teacher.length);
+      var canT = false;   /* 교사 QR 은 뺐다(선생님 2026-12-19 "교사 qr은 지우자, 어차피 링크만 있으면 전부 가능") — 늘 학생 QR 만 */
       var kind = set.kind === "teacher" && canT ? "teacher" : "student", ti = 0;
       load(function () {
         var o = document.createElement("div"); o.className = "qr-full"; o.setAttribute("role", "dialog"); o.setAttribute("aria-modal", "true");
@@ -1108,9 +1115,9 @@ window.STH_ROOT = window.STH_ROOT || (function (s) { try { return new URL("../",
       var t = unitTitle(), w = here(), base = unitBase();
       window.sthQRSet({ kind: kind === "teacher" ? "teacher" : "student", subj: t.subj, unit: t.unit, sec: "소단원 " + name, student: { url: base + "?sec=" + sec }, teacher: teacherUnit(base, w.repo, w.slug, sec) });
     };
-    function pair(stuText, tchText, onStu, onTch) {
+    function pair(stuText, tchText, onStu, onTch) {   /* 예전에는 학생·교사 두 단추 — 교사 QR 을 뺀 뒤로 학생 단추만(부르는 곳은 그대로) */
       var g = document.createElement("span"); g.className = "qr-pair";
-      [[stuText, "qr-stu", onStu], [tchText, "qr-tch", onTch]].forEach(function (x) {
+      [[stuText, "qr-stu", onStu]].forEach(function (x) {
         var b = document.createElement("button"); b.type = "button"; b.className = "qr-btn " + x[1]; b.textContent = x[0];
         b.addEventListener("click", function (e) { e.preventDefault(); e.stopPropagation(); x[2](); });
         g.appendChild(b);
@@ -1139,12 +1146,10 @@ window.STH_ROOT = window.STH_ROOT || (function (s) { try { return new URL("../",
         box.innerHTML = "<div class='sq-code'></div><div class='sq-txt'><span class='sq-kind'>🎒 학생용</span><b>" + esc(subj) + " 전체 QR</b>"
           + "<span>학생이 찍으면 " + esc(subj) + "의 모든 단원 목록이 열리고, 골라서 들어갑니다. 한 단원만 열려면 단원 카드의 ‘🎒 학생 QR’을 쓰세요.</span>"
           + "<div class='sq-row'><button type='button' class='btn primary sq-big'>🎒 학생 QR 크게 띄우기</button>"
-          + "<button type='button' class='btn sq-teacher'>🧑‍🏫 교사 QR</button>"
-          + "<a class='btn' href='" + (window.STH_ROOT || "/") + "qr/?s=" + encodeURIComponent(subj) + "'>🖨 과목 QR 모음·인쇄</a></div>"
+          + "<a class='btn' href='https://wmfsljy-coder.github.io/science-teacher-hub-qtrqwc/qr/?s=" + encodeURIComponent(subj) + "'>🖨 과목 QR 모음·인쇄</a></div>"
           + "<div class='sq-url'>" + esc(surl.replace(/^https?:\/\//, "")) + "</div></div>";
         hero.appendChild(box);
         box.querySelector(".sq-big").addEventListener("click", function () { window.sthQRSet(sset("student")); });
-        box.querySelector(".sq-teacher").addEventListener("click", function () { window.sthQRSet(sset("teacher")); });
         load(function () { var q = window.qrcode(0, "M"); q.addData(surl); q.make(); box.querySelector(".sq-code").innerHTML = q.createSvgTag({ cellSize: 4, margin: 2, scalable: true, alt: subj + " 전체 학생 QR" }); });
       }
     }
@@ -1648,7 +1653,7 @@ window.STH_ROOT = window.STH_ROOT || (function (s) { try { return new URL("../",
      그 장면 미션을 끝내면) '예측 확인하기'가 열린다. 이야기의 마지막 장면(결말)은 그 이야기의 예측 확인을 모두 마쳐야 열린다.
      미션이 어려워도 기록만 쓰면 확인할 수 있으므로 막혀서 못 나가는 일은 없다.
    · 시연 모드(교사 기본: 교사 기기·?open=1): 잠금 없음, '정답 보기' 바로 가능. 이야기 막대에 모드 전환 단추(교사에게만).
-     칠판모드 탭의 '🧪 시뮬레이션 시연'·칠판 강의 화면의 '🧪 시연' 은 ?open=0&mode=demo&sec=NN 으로 연다.
+     칠판모드 탭의 '🧪 시뮬레이션 시연'·칠판 강의 화면의 '🧪 시연' 은 ?open=1&mode=demo&sec=NN 으로 연다.
      ?mode=inquiry 로 교사도 학생 화면을 미리 볼 수 있다. 학생 기기는 늘 탐구 모드. */
 (function () {
   "use strict";
@@ -1787,7 +1792,7 @@ window.STH_ROOT = window.STH_ROOT || (function (s) { try { return new URL("../",
     if (T) Array.prototype.forEach.call(document.querySelectorAll(".board-row"), function (row) {
       if (row._pcm) return; var a0 = row.querySelector('a[href^="board-"]'); if (!a0) return; row._pcm = true;
       var m = /board-(\d+)\.html/.exec(a0.getAttribute("href")); if (!m) return;
-      var a = el("a", "btn", "🧪 시뮬레이션 시연"); a.href = "?open=0&mode=demo&sec=" + m[1]; a.style.textDecoration = "none";
+      var a = el("a", "btn", "🧪 시뮬레이션 시연"); a.href = "?open=1&mode=demo&sec=" + m[1]; a.style.textDecoration = "none";
       a.title = "이 소단원 이야기를 잠금 없는 시연 모드로 엽니다(교사에게만 보임)";
       a0.parentNode.appendChild(a);
     });
